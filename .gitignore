@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Données lourdes / générées (non versionnées)
+images_annotations_lb/
+images_annotations_cadres/
+dataset_albums/
+cadres_yolo/
+*.log
+cadre_yolo_*.log
+
+# Poids non retenus (on ne garde que best.pt)
+**/weights/last.pt
+
+# Téléchargements de poids pré-entraînés Ultralytics
+yolo11n.pt
+yolo11n-seg.pt

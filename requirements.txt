@@ -1,0 +1,19 @@
+# Pipeline de détection / segmentation des cadres d'albums illustrés (muraqqa)
+# Python >= 3.10
+
+# Détection et segmentation d'instances
+ultralytics>=8.3.0
+torch>=2.0
+torchvision
+
+# Traitement d'images et calcul
+numpy
+pillow
+matplotlib
+
+# Exploration non supervisée (clustering EfficientNet-B7)
+faiss-cpu
+scikit-learn
+
+# Notebooks
+jupyter

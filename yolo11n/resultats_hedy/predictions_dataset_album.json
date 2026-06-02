@@ -1,0 +1,5172 @@
+[
+  {
+    "image": "1001CE42_jpg_10.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_10.jpg",
+    "width": 1768,
+    "height": 2427,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6153,
+        "bbox_xyxy_px": [
+          312.9,
+          245.2,
+          1421.1,
+          1986.7
+        ],
+        "bbox_pct": [
+          17.699,
+          10.102,
+          80.377,
+          81.858
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_100.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_100.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9735,
+        "bbox_xyxy_px": [
+          376.6,
+          589.3,
+          1231.7,
+          1815.5
+        ],
+        "bbox_pct": [
+          21.302,
+          24.084,
+          69.664,
+          74.195
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_101.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_101.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9583,
+        "bbox_xyxy_px": [
+          550.3,
+          562.4,
+          1454.3,
+          1866.7
+        ],
+        "bbox_pct": [
+          31.125,
+          22.983,
+          82.258,
+          76.285
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_102.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_102.jpg",
+    "width": 1777,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.987,
+        "bbox_xyxy_px": [
+          365.2,
+          618.0,
+          1158.4,
+          1782.8
+        ],
+        "bbox_pct": [
+          20.551,
+          25.256,
+          65.189,
+          72.858
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_11.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_11.jpg",
+    "width": 1768,
+    "height": 2427,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6446,
+        "bbox_xyxy_px": [
+          408.6,
+          115.1,
+          1456.0,
+          1917.9
+        ],
+        "bbox_pct": [
+          23.111,
+          4.744,
+          82.352,
+          79.023
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_12.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_12.jpg",
+    "width": 1768,
+    "height": 2427,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9558,
+        "bbox_xyxy_px": [
+          375.2,
+          509.6,
+          1149.0,
+          1782.6
+        ],
+        "bbox_pct": [
+          21.225,
+          20.997,
+          64.99,
+          73.448
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_13.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_13.jpg",
+    "width": 1768,
+    "height": 2453,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.7673,
+        "bbox_xyxy_px": [
+          650.7,
+          580.6,
+          1380.1,
+          1863.1
+        ],
+        "bbox_pct": [
+          36.806,
+          23.67,
+          78.058,
+          75.951
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_14.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_14.jpg",
+    "width": 1768,
+    "height": 2454,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9547,
+        "bbox_xyxy_px": [
+          290.2,
+          514.1,
+          1197.6,
+          1916.6
+        ],
+        "bbox_pct": [
+          16.412,
+          20.949,
+          67.737,
+          78.099
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_15.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_15.jpg",
+    "width": 1768,
+    "height": 2453,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9172,
+        "bbox_xyxy_px": [
+          565.3,
+          525.6,
+          1471.8,
+          1929.1
+        ],
+        "bbox_pct": [
+          31.972,
+          21.425,
+          83.248,
+          78.644
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_16.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_16.jpg",
+    "width": 1768,
+    "height": 2454,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.97,
+        "bbox_xyxy_px": [
+          297.1,
+          574.2,
+          1219.2,
+          1865.5
+        ],
+        "bbox_pct": [
+          16.805,
+          23.397,
+          68.96,
+          76.017
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_17.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_17.jpg",
+    "width": 1768,
+    "height": 2454,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9217,
+        "bbox_xyxy_px": [
+          544.0,
+          566.7,
+          1527.7,
+          1869.1
+        ],
+        "bbox_pct": [
+          30.769,
+          23.092,
+          86.406,
+          76.166
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_18.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_18.jpg",
+    "width": 1768,
+    "height": 2454,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.957,
+        "bbox_xyxy_px": [
+          371.8,
+          624.3,
+          1149.9,
+          1798.4
+        ],
+        "bbox_pct": [
+          21.027,
+          25.441,
+          65.038,
+          73.284
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_19.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_19.jpg",
+    "width": 1768,
+    "height": 2453,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9473,
+        "bbox_xyxy_px": [
+          605.1,
+          634.3,
+          1387.0,
+          1808.3
+        ],
+        "bbox_pct": [
+          34.223,
+          25.86,
+          78.449,
+          73.718
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_20.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_20.jpg",
+    "width": 1768,
+    "height": 2453,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9646,
+        "bbox_xyxy_px": [
+          370.0,
+          623.7,
+          1153.4,
+          1807.0
+        ],
+        "bbox_pct": [
+          20.925,
+          25.425,
+          65.239,
+          73.666
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_21.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_21.jpg",
+    "width": 1768,
+    "height": 2453,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9445,
+        "bbox_xyxy_px": [
+          614.9,
+          617.3,
+          1393.1,
+          1811.8
+        ],
+        "bbox_pct": [
+          34.781,
+          25.166,
+          78.797,
+          73.861
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_22.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_22.jpg",
+    "width": 1768,
+    "height": 2454,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9283,
+        "bbox_xyxy_px": [
+          356.9,
+          589.0,
+          1153.8,
+          1815.6
+        ],
+        "bbox_pct": [
+          20.184,
+          24.003,
+          65.259,
+          73.984
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_23.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_23.jpg",
+    "width": 1768,
+    "height": 2464,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6432,
+        "bbox_xyxy_px": [
+          602.6,
+          580.0,
+          1478.7,
+          1857.5
+        ],
+        "bbox_pct": [
+          34.082,
+          23.539,
+          83.636,
+          75.386
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.5889,
+        "bbox_xyxy_px": [
+          51.0,
+          587.2,
+          1486.4,
+          1845.0
+        ],
+        "bbox_pct": [
+          2.885,
+          23.83,
+          84.073,
+          74.879
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_24.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_24.jpg",
+    "width": 1768,
+    "height": 2464,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9641,
+        "bbox_xyxy_px": [
+          350.6,
+          433.4,
+          1266.3,
+          2035.9
+        ],
+        "bbox_pct": [
+          19.83,
+          17.589,
+          71.624,
+          82.626
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_25.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_25.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9542,
+        "bbox_xyxy_px": [
+          659.7,
+          650.1,
+          1375.0,
+          1788.9
+        ],
+        "bbox_pct": [
+          37.311,
+          26.566,
+          77.773,
+          73.106
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_26.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_26.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.953,
+        "bbox_xyxy_px": [
+          392.8,
+          603.9,
+          1092.3,
+          1753.7
+        ],
+        "bbox_pct": [
+          22.217,
+          24.68,
+          61.781,
+          71.669
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_27.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_27.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9258,
+        "bbox_xyxy_px": [
+          659.6,
+          646.9,
+          1377.2,
+          1796.1
+        ],
+        "bbox_pct": [
+          37.31,
+          26.436,
+          77.894,
+          73.4
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_28.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_28.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9717,
+        "bbox_xyxy_px": [
+          372.3,
+          648.6,
+          1145.8,
+          1747.9
+        ],
+        "bbox_pct": [
+          21.06,
+          26.506,
+          64.806,
+          71.428
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_29.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_29.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.966,
+        "bbox_xyxy_px": [
+          540.2,
+          578.8,
+          1381.9,
+          1836.8
+        ],
+        "bbox_pct": [
+          30.553,
+          23.654,
+          78.164,
+          75.062
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_30.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_30.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9832,
+        "bbox_xyxy_px": [
+          409.1,
+          653.4,
+          1158.9,
+          1769.7
+        ],
+        "bbox_pct": [
+          23.137,
+          26.702,
+          65.549,
+          72.32
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_6.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_6.jpg",
+    "width": 1768,
+    "height": 2443,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9693,
+        "bbox_xyxy_px": [
+          371.0,
+          566.3,
+          1147.0,
+          1836.0
+        ],
+        "bbox_pct": [
+          20.987,
+          23.182,
+          64.873,
+          75.154
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_7.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_7.jpg",
+    "width": 1768,
+    "height": 2443,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.974,
+        "bbox_xyxy_px": [
+          624.6,
+          540.9,
+          1397.3,
+          1846.2
+        ],
+        "bbox_pct": [
+          35.327,
+          22.14,
+          79.032,
+          75.57
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_71.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_71.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9799,
+        "bbox_xyxy_px": [
+          611.0,
+          554.9,
+          1458.6,
+          1853.9
+        ],
+        "bbox_pct": [
+          34.559,
+          22.677,
+          82.502,
+          75.763
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_72.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_72.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9391,
+        "bbox_xyxy_px": [
+          304.3,
+          548.4,
+          1212.4,
+          1908.6
+        ],
+        "bbox_pct": [
+          17.211,
+          22.411,
+          68.574,
+          77.997
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_73.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_73.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9762,
+        "bbox_xyxy_px": [
+          542.3,
+          574.1,
+          1392.4,
+          1813.9
+        ],
+        "bbox_pct": [
+          30.675,
+          23.462,
+          78.755,
+          74.129
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_74.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_74.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9433,
+        "bbox_xyxy_px": [
+          369.6,
+          571.8,
+          1310.3,
+          1892.8
+        ],
+        "bbox_pct": [
+          20.904,
+          23.367,
+          74.109,
+          77.35
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_75.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_75.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9554,
+        "bbox_xyxy_px": [
+          576.4,
+          510.4,
+          1383.4,
+          1830.3
+        ],
+        "bbox_pct": [
+          32.599,
+          20.859,
+          78.246,
+          74.798
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_76.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_76.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.973,
+        "bbox_xyxy_px": [
+          424.8,
+          649.9,
+          1182.6,
+          1752.8
+        ],
+        "bbox_pct": [
+          24.029,
+          26.558,
+          66.889,
+          71.631
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_77.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_77.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9366,
+        "bbox_xyxy_px": [
+          350.9,
+          505.4,
+          1403.5,
+          1916.0
+        ],
+        "bbox_pct": [
+          19.848,
+          20.655,
+          79.381,
+          78.299
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_78.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_78.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.819,
+        "bbox_xyxy_px": [
+          574.4,
+          490.2,
+          1182.5,
+          1916.4
+        ],
+        "bbox_pct": [
+          32.488,
+          20.034,
+          66.884,
+          78.318
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.5742,
+        "bbox_xyxy_px": [
+          287.8,
+          483.5,
+          1178.1,
+          1935.2
+        ],
+        "bbox_pct": [
+          16.279,
+          19.76,
+          66.634,
+          79.085
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.2529,
+        "bbox_xyxy_px": [
+          581.0,
+          483.3,
+          804.4,
+          1938.8
+        ],
+        "bbox_pct": [
+          32.864,
+          19.751,
+          45.496,
+          79.233
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_79.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_79.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.88,
+        "bbox_xyxy_px": [
+          548.3,
+          516.6,
+          1163.2,
+          1906.5
+        ],
+        "bbox_pct": [
+          31.015,
+          21.112,
+          65.791,
+          77.91
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_8.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_8.jpg",
+    "width": 1768,
+    "height": 2443,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9771,
+        "bbox_xyxy_px": [
+          327.9,
+          573.4,
+          1194.6,
+          1846.3
+        ],
+        "bbox_pct": [
+          18.545,
+          23.473,
+          67.569,
+          75.575
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_80.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_80.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9466,
+        "bbox_xyxy_px": [
+          377.1,
+          492.8,
+          1376.6,
+          1927.8
+        ],
+        "bbox_pct": [
+          21.33,
+          20.139,
+          77.862,
+          78.784
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_81.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_81.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9639,
+        "bbox_xyxy_px": [
+          673.3,
+          572.4,
+          1392.3,
+          1795.8
+        ],
+        "bbox_pct": [
+          38.085,
+          23.391,
+          78.748,
+          73.389
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_82.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_82.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9537,
+        "bbox_xyxy_px": [
+          349.1,
+          574.2,
+          1074.4,
+          1809.2
+        ],
+        "bbox_pct": [
+          19.747,
+          23.464,
+          60.772,
+          73.934
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_83.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_83.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9223,
+        "bbox_xyxy_px": [
+          532.5,
+          525.8,
+          1460.6,
+          1898.6
+        ],
+        "bbox_pct": [
+          30.119,
+          21.487,
+          82.612,
+          77.589
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_84.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_84.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9698,
+        "bbox_xyxy_px": [
+          335.5,
+          608.0,
+          1155.8,
+          1843.8
+        ],
+        "bbox_pct": [
+          18.976,
+          24.847,
+          65.374,
+          75.348
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_85.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_85.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9122,
+        "bbox_xyxy_px": [
+          518.8,
+          449.8,
+          1394.0,
+          1920.0
+        ],
+        "bbox_pct": [
+          29.344,
+          18.38,
+          78.846,
+          78.465
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_86.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_86.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9342,
+        "bbox_xyxy_px": [
+          387.0,
+          463.8,
+          1236.5,
+          1894.5
+        ],
+        "bbox_pct": [
+          21.892,
+          18.952,
+          69.938,
+          77.422
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_87.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_87.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9764,
+        "bbox_xyxy_px": [
+          563.9,
+          506.5,
+          1396.0,
+          1874.5
+        ],
+        "bbox_pct": [
+          31.896,
+          20.7,
+          78.961,
+          76.604
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_88.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_88.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9444,
+        "bbox_xyxy_px": [
+          335.6,
+          644.1,
+          1081.5,
+          1893.5
+        ],
+        "bbox_pct": [
+          18.984,
+          26.322,
+          61.173,
+          77.381
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_89.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_89.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.4942,
+        "bbox_xyxy_px": [
+          471.6,
+          260.2,
+          1431.8,
+          1896.8
+        ],
+        "bbox_pct": [
+          26.673,
+          10.634,
+          80.982,
+          77.514
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_9.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_9.jpg",
+    "width": 1768,
+    "height": 2443,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9701,
+        "bbox_xyxy_px": [
+          565.7,
+          594.1,
+          1450.6,
+          1869.9
+        ],
+        "bbox_pct": [
+          31.997,
+          24.32,
+          82.05,
+          76.541
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_90.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_90.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9745,
+        "bbox_xyxy_px": [
+          284.5,
+          421.6,
+          1422.2,
+          1956.3
+        ],
+        "bbox_pct": [
+          16.089,
+          17.23,
+          80.444,
+          79.947
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_91.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_91.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.4249,
+        "bbox_xyxy_px": [
+          456.1,
+          176.3,
+          1700.5,
+          1942.9
+        ],
+        "bbox_pct": [
+          25.8,
+          7.207,
+          96.185,
+          79.397
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_92.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_92.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9762,
+        "bbox_xyxy_px": [
+          408.7,
+          593.1,
+          1234.4,
+          1832.5
+        ],
+        "bbox_pct": [
+          23.116,
+          24.237,
+          69.82,
+          74.89
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_93.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_93.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9331,
+        "bbox_xyxy_px": [
+          443.4,
+          497.0,
+          1421.0,
+          1809.7
+        ],
+        "bbox_pct": [
+          25.077,
+          20.31,
+          80.372,
+          73.955
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_94.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_94.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.901,
+        "bbox_xyxy_px": [
+          343.2,
+          502.5,
+          1373.7,
+          1782.6
+        ],
+        "bbox_pct": [
+          19.41,
+          20.537,
+          77.698,
+          72.85
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_95.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_95.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9879,
+        "bbox_xyxy_px": [
+          531.6,
+          610.4,
+          1377.3,
+          1791.9
+        ],
+        "bbox_pct": [
+          30.069,
+          24.946,
+          77.899,
+          73.229
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_96.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_96.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9631,
+        "bbox_xyxy_px": [
+          370.6,
+          563.9,
+          1216.7,
+          1844.4
+        ],
+        "bbox_pct": [
+          20.961,
+          23.045,
+          68.817,
+          75.373
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_97.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_97.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9064,
+        "bbox_xyxy_px": [
+          523.1,
+          551.5,
+          1389.4,
+          1835.9
+        ],
+        "bbox_pct": [
+          29.588,
+          22.536,
+          78.583,
+          75.027
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_98.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_98.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9856,
+        "bbox_xyxy_px": [
+          338.7,
+          572.3,
+          1223.0,
+          1826.2
+        ],
+        "bbox_pct": [
+          19.159,
+          23.387,
+          69.175,
+          74.63
+        ]
+      }
+    ]
+  },
+  {
+    "image": "1001CE42_jpg_99.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/1001CE42_jpg_99.jpg",
+    "width": 1768,
+    "height": 2447,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9814,
+        "bbox_xyxy_px": [
+          559.7,
+          612.3,
+          1382.3,
+          1796.1
+        ],
+        "bbox_pct": [
+          31.66,
+          25.022,
+          78.185,
+          73.4
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2006AP1268.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2006AP1268.jpg",
+    "width": 1743,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9443,
+        "bbox_xyxy_px": [
+          250.7,
+          509.4,
+          1214.7,
+          1927.5
+        ],
+        "bbox_pct": [
+          14.386,
+          20.374,
+          69.69,
+          77.1
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2006BC7484.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2006BC7484.jpg",
+    "width": 1719,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9606,
+        "bbox_xyxy_px": [
+          189.5,
+          279.1,
+          1461.3,
+          2195.0
+        ],
+        "bbox_pct": [
+          11.026,
+          11.165,
+          85.006,
+          87.802
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2006BC7486.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2006BC7486.jpg",
+    "width": 1697,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9544,
+        "bbox_xyxy_px": [
+          181.8,
+          458.1,
+          1240.1,
+          2029.5
+        ],
+        "bbox_pct": [
+          10.712,
+          18.326,
+          73.075,
+          81.181
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2006BC7547.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2006BC7547.jpg",
+    "width": 1729,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9718,
+        "bbox_xyxy_px": [
+          195.9,
+          462.9,
+          1304.0,
+          2001.2
+        ],
+        "bbox_pct": [
+          11.332,
+          18.514,
+          75.418,
+          80.047
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2006BD6416.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2006BD6416.jpg",
+    "width": 1951,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6707,
+        "bbox_xyxy_px": [
+          169.2,
+          86.6,
+          1807.2,
+          1990.4
+        ],
+        "bbox_pct": [
+          8.672,
+          3.466,
+          92.629,
+          79.618
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2006BD6417.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2006BD6417.jpg",
+    "width": 1725,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.987,
+        "bbox_xyxy_px": [
+          200.3,
+          363.9,
+          1366.7,
+          2072.7
+        ],
+        "bbox_pct": [
+          11.609,
+          14.555,
+          79.231,
+          82.91
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2012FG1569.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2012FG1569.jpg",
+    "width": 1768,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9409,
+        "bbox_xyxy_px": [
+          170.2,
+          295.4,
+          1477.2,
+          2071.4
+        ],
+        "bbox_pct": [
+          9.627,
+          11.816,
+          83.553,
+          82.857
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1021.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1021.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9551,
+        "bbox_xyxy_px": [
+          396.8,
+          313.6,
+          1532.0,
+          1866.2
+        ],
+        "bbox_pct": [
+          21.163,
+          12.546,
+          81.706,
+          74.649
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1028.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1028.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9457,
+        "bbox_xyxy_px": [
+          273.9,
+          584.7,
+          1245.3,
+          1958.3
+        ],
+        "bbox_pct": [
+          14.607,
+          23.386,
+          66.418,
+          78.333
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1029.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1029.jpg",
+    "width": 1831,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.7436,
+        "bbox_xyxy_px": [
+          179.5,
+          272.1,
+          1587.0,
+          2146.1
+        ],
+        "bbox_pct": [
+          9.802,
+          10.885,
+          86.673,
+          85.846
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1032.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1032.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8943,
+        "bbox_xyxy_px": [
+          216.2,
+          267.4,
+          1529.6,
+          2086.6
+        ],
+        "bbox_pct": [
+          11.53,
+          10.698,
+          81.576,
+          83.465
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1033.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1033.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": []
+  },
+  {
+    "image": "2013GB1034.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1034.jpg",
+    "width": 1825,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9321,
+        "bbox_xyxy_px": [
+          547.6,
+          553.6,
+          1552.7,
+          1928.5
+        ],
+        "bbox_pct": [
+          30.006,
+          22.143,
+          85.08,
+          77.139
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1035.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1035.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9688,
+        "bbox_xyxy_px": [
+          282.8,
+          426.9,
+          1338.5,
+          2003.3
+        ],
+        "bbox_pct": [
+          15.085,
+          17.075,
+          71.385,
+          80.134
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1039.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1039.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9355,
+        "bbox_xyxy_px": [
+          482.3,
+          461.0,
+          1553.2,
+          1989.4
+        ],
+        "bbox_pct": [
+          25.72,
+          18.439,
+          82.836,
+          79.576
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1078.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1078.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.899,
+        "bbox_xyxy_px": [
+          584.1,
+          547.5,
+          1561.3,
+          1941.0
+        ],
+        "bbox_pct": [
+          31.153,
+          21.9,
+          83.27,
+          77.638
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1083.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1083.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9701,
+        "bbox_xyxy_px": [
+          306.5,
+          437.0,
+          1457.9,
+          2067.5
+        ],
+        "bbox_pct": [
+          16.344,
+          17.481,
+          77.756,
+          82.7
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1167.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1167.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9641,
+        "bbox_xyxy_px": [
+          345.1,
+          322.4,
+          1631.7,
+          2061.9
+        ],
+        "bbox_pct": [
+          18.404,
+          12.895,
+          87.023,
+          82.475
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2013GB1188.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2013GB1188.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9658,
+        "bbox_xyxy_px": [
+          255.8,
+          585.8,
+          1249.8,
+          1970.1
+        ],
+        "bbox_pct": [
+          13.643,
+          23.431,
+          66.655,
+          78.806
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2022NF9401.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2022NF9401.jpg",
+    "width": 1875,
+    "height": 2500,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9546,
+        "bbox_xyxy_px": [
+          583.1,
+          600.6,
+          1528.7,
+          2004.2
+        ],
+        "bbox_pct": [
+          31.097,
+          24.024,
+          81.531,
+          80.169
+        ]
+      }
+    ]
+  },
+  {
+    "image": "2024NX3125.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/2024NX3125.jpg",
+    "width": 2500,
+    "height": 1824,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6956,
+        "bbox_xyxy_px": [
+          432.0,
+          250.9,
+          2120.6,
+          1603.2
+        ],
+        "bbox_pct": [
+          17.281,
+          13.758,
+          84.825,
+          87.893
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861247.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861247.jpg",
+    "width": 2400,
+    "height": 3527,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6762,
+        "bbox_xyxy_px": [
+          0.0,
+          207.6,
+          2269.5,
+          2773.8
+        ],
+        "bbox_pct": [
+          0.0,
+          5.886,
+          94.562,
+          78.646
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.2593,
+        "bbox_xyxy_px": [
+          746.6,
+          235.6,
+          2265.2,
+          2770.2
+        ],
+        "bbox_pct": [
+          31.11,
+          6.681,
+          94.384,
+          78.543
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861259.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861259.jpg",
+    "width": 2400,
+    "height": 3527,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6602,
+        "bbox_xyxy_px": [
+          266.4,
+          418.8,
+          2169.2,
+          2995.6
+        ],
+        "bbox_pct": [
+          11.099,
+          11.873,
+          90.384,
+          84.933
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.6028,
+        "bbox_xyxy_px": [
+          291.8,
+          0.8,
+          2217.4,
+          1227.4
+        ],
+        "bbox_pct": [
+          12.158,
+          0.023,
+          92.39,
+          34.799
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.5321,
+        "bbox_xyxy_px": [
+          2306.5,
+          0.0,
+          2400.0,
+          2570.9
+        ],
+        "bbox_pct": [
+          96.106,
+          0.0,
+          100.0,
+          72.891
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861268.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861268.jpg",
+    "width": 2400,
+    "height": 3535,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8064,
+        "bbox_xyxy_px": [
+          171.7,
+          343.0,
+          2158.3,
+          2541.6
+        ],
+        "bbox_pct": [
+          7.156,
+          9.703,
+          89.93,
+          71.897
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.2665,
+        "bbox_xyxy_px": [
+          2288.0,
+          7.5,
+          2400.0,
+          2416.9
+        ],
+        "bbox_pct": [
+          95.334,
+          0.213,
+          100.0,
+          68.371
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861271.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861271.jpg",
+    "width": 2400,
+    "height": 1651,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.7132,
+        "bbox_xyxy_px": [
+          640.3,
+          74.6,
+          2236.9,
+          1568.6
+        ],
+        "bbox_pct": [
+          26.679,
+          4.52,
+          93.205,
+          95.009
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.4072,
+        "bbox_xyxy_px": [
+          1287.7,
+          83.3,
+          2241.6,
+          1566.4
+        ],
+        "bbox_pct": [
+          53.654,
+          5.047,
+          93.399,
+          94.877
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861274.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861274.jpg",
+    "width": 2400,
+    "height": 3527,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.831,
+        "bbox_xyxy_px": [
+          259.4,
+          181.5,
+          2241.7,
+          2582.7
+        ],
+        "bbox_pct": [
+          10.806,
+          5.147,
+          93.403,
+          73.227
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861280.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861280.jpg",
+    "width": 2400,
+    "height": 3534,
+    "detections": []
+  },
+  {
+    "image": "421861283.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861283.jpg",
+    "width": 2400,
+    "height": 3519,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8338,
+        "bbox_xyxy_px": [
+          153.0,
+          230.6,
+          2210.9,
+          2419.8
+        ],
+        "bbox_pct": [
+          6.375,
+          6.554,
+          92.121,
+          68.764
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861289.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861289.jpg",
+    "width": 2400,
+    "height": 3535,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9183,
+        "bbox_xyxy_px": [
+          260.5,
+          211.2,
+          2074.1,
+          2236.6
+        ],
+        "bbox_pct": [
+          10.853,
+          5.975,
+          86.421,
+          63.27
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.4825,
+        "bbox_xyxy_px": [
+          262.2,
+          0.0,
+          2083.7,
+          531.9
+        ],
+        "bbox_pct": [
+          10.925,
+          0.0,
+          86.822,
+          15.046
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.3273,
+        "bbox_xyxy_px": [
+          262.5,
+          1.0,
+          2093.2,
+          799.7
+        ],
+        "bbox_pct": [
+          10.937,
+          0.029,
+          87.216,
+          22.622
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.2572,
+        "bbox_xyxy_px": [
+          261.3,
+          0.0,
+          2075.6,
+          1371.3
+        ],
+        "bbox_pct": [
+          10.888,
+          0.0,
+          86.484,
+          38.791
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861304.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861304.jpg",
+    "width": 2400,
+    "height": 3527,
+    "detections": []
+  },
+  {
+    "image": "421861310.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861310.jpg",
+    "width": 2400,
+    "height": 3525,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.4853,
+        "bbox_xyxy_px": [
+          96.7,
+          43.8,
+          2176.1,
+          2484.4
+        ],
+        "bbox_pct": [
+          4.029,
+          1.243,
+          90.67,
+          70.478
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.3852,
+        "bbox_xyxy_px": [
+          2091.1,
+          0.0,
+          2400.0,
+          2574.7
+        ],
+        "bbox_pct": [
+          87.128,
+          0.0,
+          100.0,
+          73.04
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861316.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861316.jpg",
+    "width": 2400,
+    "height": 3525,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8048,
+        "bbox_xyxy_px": [
+          31.4,
+          272.2,
+          2223.1,
+          2376.4
+        ],
+        "bbox_pct": [
+          1.308,
+          7.721,
+          92.628,
+          67.415
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861319.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861319.jpg",
+    "width": 2400,
+    "height": 3508,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.3688,
+        "bbox_xyxy_px": [
+          0.0,
+          65.7,
+          2318.9,
+          2355.8
+        ],
+        "bbox_pct": [
+          0.0,
+          1.874,
+          96.622,
+          67.155
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861322.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861322.jpg",
+    "width": 2400,
+    "height": 3525,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.7347,
+        "bbox_xyxy_px": [
+          2220.3,
+          0.0,
+          2400.0,
+          2460.7
+        ],
+        "bbox_pct": [
+          92.511,
+          0.0,
+          100.0,
+          69.808
+        ]
+      }
+    ]
+  },
+  {
+    "image": "421861328.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/421861328.jpg",
+    "width": 2400,
+    "height": 3525,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8805,
+        "bbox_xyxy_px": [
+          254.4,
+          135.7,
+          2199.9,
+          2688.8
+        ],
+        "bbox_pct": [
+          10.6,
+          3.85,
+          91.663,
+          76.277
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575753.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575753.jpg",
+    "width": 2400,
+    "height": 3507,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8321,
+        "bbox_xyxy_px": [
+          272.0,
+          41.6,
+          2270.8,
+          2552.5
+        ],
+        "bbox_pct": [
+          11.335,
+          1.185,
+          94.615,
+          72.784
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575771.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575771.jpg",
+    "width": 2400,
+    "height": 3519,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.5645,
+        "bbox_xyxy_px": [
+          237.7,
+          93.7,
+          2102.1,
+          770.5
+        ],
+        "bbox_pct": [
+          9.905,
+          2.663,
+          87.587,
+          21.896
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.3185,
+        "bbox_xyxy_px": [
+          229.9,
+          95.1,
+          2105.4,
+          1908.5
+        ],
+        "bbox_pct": [
+          9.579,
+          2.702,
+          87.725,
+          54.234
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575780.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575780.jpg",
+    "width": 2400,
+    "height": 3506,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9034,
+        "bbox_xyxy_px": [
+          252.3,
+          216.4,
+          2226.5,
+          2490.9
+        ],
+        "bbox_pct": [
+          10.513,
+          6.173,
+          92.77,
+          71.046
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575783.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575783.jpg",
+    "width": 2400,
+    "height": 3487,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9332,
+        "bbox_xyxy_px": [
+          193.7,
+          403.2,
+          2097.8,
+          2826.4
+        ],
+        "bbox_pct": [
+          8.073,
+          11.564,
+          87.407,
+          81.057
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575792.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575792.jpg",
+    "width": 2400,
+    "height": 3493,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8521,
+        "bbox_xyxy_px": [
+          167.8,
+          233.7,
+          2028.2,
+          2869.0
+        ],
+        "bbox_pct": [
+          6.992,
+          6.692,
+          84.506,
+          82.136
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575798.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575798.jpg",
+    "width": 2400,
+    "height": 3502,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8851,
+        "bbox_xyxy_px": [
+          219.1,
+          499.7,
+          2032.8,
+          2994.3
+        ],
+        "bbox_pct": [
+          9.129,
+          14.269,
+          84.698,
+          85.503
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575801.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575801.jpg",
+    "width": 2400,
+    "height": 3515,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.3819,
+        "bbox_xyxy_px": [
+          211.9,
+          382.5,
+          1283.0,
+          2704.8
+        ],
+        "bbox_pct": [
+          8.83,
+          10.882,
+          53.46,
+          76.95
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575810.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575810.jpg",
+    "width": 2400,
+    "height": 3495,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8324,
+        "bbox_xyxy_px": [
+          263.1,
+          1280.0,
+          1229.3,
+          3209.4
+        ],
+        "bbox_pct": [
+          10.963,
+          36.623,
+          51.22,
+          91.829
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.702,
+        "bbox_xyxy_px": [
+          282.4,
+          300.0,
+          2097.5,
+          2739.4
+        ],
+        "bbox_pct": [
+          11.768,
+          8.584,
+          87.394,
+          78.381
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575816.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575816.jpg",
+    "width": 2400,
+    "height": 3488,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8187,
+        "bbox_xyxy_px": [
+          236.0,
+          163.3,
+          1190.2,
+          1707.3
+        ],
+        "bbox_pct": [
+          9.833,
+          4.682,
+          49.592,
+          48.948
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.6461,
+        "bbox_xyxy_px": [
+          1186.5,
+          150.1,
+          2118.8,
+          1542.3
+        ],
+        "bbox_pct": [
+          49.438,
+          4.302,
+          88.283,
+          44.217
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.456,
+        "bbox_xyxy_px": [
+          226.2,
+          161.7,
+          1217.1,
+          2378.9
+        ],
+        "bbox_pct": [
+          9.424,
+          4.636,
+          50.713,
+          68.203
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575825.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575825.jpg",
+    "width": 2400,
+    "height": 3514,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.7877,
+        "bbox_xyxy_px": [
+          359.5,
+          358.2,
+          2136.3,
+          2811.6
+        ],
+        "bbox_pct": [
+          14.981,
+          10.194,
+          89.012,
+          80.012
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.2568,
+        "bbox_xyxy_px": [
+          1135.4,
+          0.0,
+          2400.0,
+          2554.6
+        ],
+        "bbox_pct": [
+          47.309,
+          0.0,
+          100.0,
+          72.698
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575837.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575837.jpg",
+    "width": 2400,
+    "height": 3489,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8557,
+        "bbox_xyxy_px": [
+          707.7,
+          167.4,
+          2140.3,
+          2529.0
+        ],
+        "bbox_pct": [
+          29.488,
+          4.798,
+          89.18,
+          72.484
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.5043,
+        "bbox_xyxy_px": [
+          138.3,
+          1113.6,
+          2143.5,
+          3161.0
+        ],
+        "bbox_pct": [
+          5.761,
+          31.918,
+          89.313,
+          90.599
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575843.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575843.jpg",
+    "width": 2400,
+    "height": 3517,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9336,
+        "bbox_xyxy_px": [
+          267.3,
+          756.5,
+          1933.9,
+          3256.0
+        ],
+        "bbox_pct": [
+          11.137,
+          21.511,
+          80.578,
+          92.578
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.7752,
+        "bbox_xyxy_px": [
+          265.9,
+          427.4,
+          1831.1,
+          2852.2
+        ],
+        "bbox_pct": [
+          11.08,
+          12.153,
+          76.297,
+          81.097
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.5965,
+        "bbox_xyxy_px": [
+          281.8,
+          7.5,
+          2209.6,
+          543.0
+        ],
+        "bbox_pct": [
+          11.743,
+          0.214,
+          92.068,
+          15.44
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.3913,
+        "bbox_xyxy_px": [
+          2300.4,
+          2.0,
+          2400.0,
+          2556.5
+        ],
+        "bbox_pct": [
+          95.849,
+          0.058,
+          100.0,
+          72.69
+        ]
+      }
+    ]
+  },
+  {
+    "image": "474575846.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/474575846.jpg",
+    "width": 2400,
+    "height": 3495,
+    "detections": []
+  },
+  {
+    "image": "55.121.10.39.JPG",
+    "path": "/home/thraffray/memoire/dataset_albums/55.121.10.39.JPG",
+    "width": 1344,
+    "height": 1936,
+    "detections": []
+  },
+  {
+    "image": "CAT 27r1_89B.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/CAT 27r1_89B.jpg",
+    "width": 1346,
+    "height": 2000,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9548,
+        "bbox_xyxy_px": [
+          128.2,
+          406.8,
+          958.5,
+          1574.5
+        ],
+        "bbox_pct": [
+          9.522,
+          20.342,
+          71.208,
+          78.725
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP164659.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP164659.jpg",
+    "width": 2713,
+    "height": 3996,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9471,
+        "bbox_xyxy_px": [
+          299.8,
+          818.1,
+          1924.4,
+          3054.7
+        ],
+        "bbox_pct": [
+          11.052,
+          20.474,
+          70.934,
+          76.445
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP164660.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP164660.jpg",
+    "width": 2692,
+    "height": 4000,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9497,
+        "bbox_xyxy_px": [
+          908.8,
+          845.4,
+          2439.9,
+          3074.0
+        ],
+        "bbox_pct": [
+          33.76,
+          21.134,
+          90.636,
+          76.849
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP164683.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP164683.jpg",
+    "width": 2751,
+    "height": 4000,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9202,
+        "bbox_xyxy_px": [
+          924.5,
+          815.7,
+          2526.3,
+          3142.5
+        ],
+        "bbox_pct": [
+          33.607,
+          20.393,
+          91.833,
+          78.562
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP164684.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP164684.jpg",
+    "width": 2717,
+    "height": 4000,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9496,
+        "bbox_xyxy_px": [
+          294.4,
+          822.5,
+          1906.3,
+          3085.5
+        ],
+        "bbox_pct": [
+          10.836,
+          20.563,
+          70.162,
+          77.138
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP231356.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP231356.jpg",
+    "width": 2758,
+    "height": 4000,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9553,
+        "bbox_xyxy_px": [
+          881.2,
+          860.7,
+          2451.6,
+          3144.2
+        ],
+        "bbox_pct": [
+          31.95,
+          21.517,
+          88.892,
+          78.605
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP231966.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP231966.jpg",
+    "width": 2713,
+    "height": 4000,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9582,
+        "bbox_xyxy_px": [
+          296.0,
+          813.7,
+          1935.6,
+          3143.8
+        ],
+        "bbox_pct": [
+          10.91,
+          20.343,
+          71.345,
+          78.595
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP234021.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP234021.jpg",
+    "width": 2513,
+    "height": 3746,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9167,
+        "bbox_xyxy_px": [
+          725.6,
+          683.8,
+          2276.7,
+          2981.6
+        ],
+        "bbox_pct": [
+          28.875,
+          18.254,
+          90.596,
+          79.594
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP234074.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP234074.jpg",
+    "width": 1266,
+    "height": 1875,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6197,
+        "bbox_xyxy_px": [
+          38.0,
+          161.6,
+          1197.9,
+          1551.5
+        ],
+        "bbox_pct": [
+          3.002,
+          8.617,
+          94.618,
+          82.747
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP235836.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP235836.jpg",
+    "width": 2509,
+    "height": 3746,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9497,
+        "bbox_xyxy_px": [
+          238.5,
+          686.6,
+          1804.6,
+          2987.9
+        ],
+        "bbox_pct": [
+          9.505,
+          18.33,
+          71.925,
+          79.764
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP235886.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP235886.jpg",
+    "width": 2515,
+    "height": 3746,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9328,
+        "bbox_xyxy_px": [
+          501.0,
+          473.0,
+          2312.0,
+          3166.7
+        ],
+        "bbox_pct": [
+          19.919,
+          12.627,
+          91.927,
+          84.536
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP240656.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP240656.jpg",
+    "width": 2621,
+    "height": 3960,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.954,
+        "bbox_xyxy_px": [
+          511.1,
+          438.2,
+          2508.2,
+          3241.8
+        ],
+        "bbox_pct": [
+          19.5,
+          11.066,
+          95.695,
+          81.863
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP240813.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP240813.jpg",
+    "width": 2634,
+    "height": 3878,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9714,
+        "bbox_xyxy_px": [
+          283.9,
+          648.3,
+          2051.5,
+          3208.0
+        ],
+        "bbox_pct": [
+          10.777,
+          16.716,
+          77.885,
+          82.722
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP245154.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP245154.jpg",
+    "width": 1218,
+    "height": 1860,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9713,
+        "bbox_xyxy_px": [
+          93.9,
+          298.2,
+          978.1,
+          1530.1
+        ],
+        "bbox_pct": [
+          7.713,
+          16.032,
+          80.303,
+          82.263
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246527.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246527.jpg",
+    "width": 2550,
+    "height": 3798,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9646,
+        "bbox_xyxy_px": [
+          199.6,
+          653.6,
+          1761.8,
+          3066.4
+        ],
+        "bbox_pct": [
+          7.828,
+          17.209,
+          69.092,
+          80.737
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246532.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246532.jpg",
+    "width": 3899,
+    "height": 2695,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.5247,
+        "bbox_xyxy_px": [
+          801.0,
+          227.0,
+          3360.4,
+          2234.3
+        ],
+        "bbox_pct": [
+          20.544,
+          8.423,
+          86.187,
+          82.905
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246533.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246533.jpg",
+    "width": 1958,
+    "height": 1340,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6002,
+        "bbox_xyxy_px": [
+          463.5,
+          268.1,
+          1686.5,
+          1244.9
+        ],
+        "bbox_pct": [
+          23.674,
+          20.005,
+          86.131,
+          92.902
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246534.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246534.jpg",
+    "width": 3869,
+    "height": 2662,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.7723,
+        "bbox_xyxy_px": [
+          792.8,
+          481.2,
+          3393.2,
+          2498.1
+        ],
+        "bbox_pct": [
+          20.491,
+          18.078,
+          87.702,
+          93.843
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246535.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246535.jpg",
+    "width": 2687,
+    "height": 3877,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9721,
+        "bbox_xyxy_px": [
+          279.1,
+          421.9,
+          2069.0,
+          3143.4
+        ],
+        "bbox_pct": [
+          10.386,
+          10.881,
+          77.002,
+          81.077
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.3326,
+        "bbox_xyxy_px": [
+          2576.2,
+          1.9,
+          2687.0,
+          2809.0
+        ],
+        "bbox_pct": [
+          95.877,
+          0.049,
+          100.0,
+          72.452
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246540.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246540.jpg",
+    "width": 2519,
+    "height": 3814,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9545,
+        "bbox_xyxy_px": [
+          213.9,
+          765.6,
+          1819.0,
+          3049.6
+        ],
+        "bbox_pct": [
+          8.49,
+          20.073,
+          72.21,
+          79.959
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.5461,
+        "bbox_xyxy_px": [
+          2421.1,
+          0.0,
+          2519.0,
+          2703.7
+        ],
+        "bbox_pct": [
+          96.113,
+          0.0,
+          100.0,
+          70.889
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246542.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246542.jpg",
+    "width": 2656,
+    "height": 3912,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9416,
+        "bbox_xyxy_px": [
+          276.9,
+          715.7,
+          1860.7,
+          3107.0
+        ],
+        "bbox_pct": [
+          10.425,
+          18.295,
+          70.056,
+          79.423
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.5368,
+        "bbox_xyxy_px": [
+          2535.8,
+          0.0,
+          2656.0,
+          2853.3
+        ],
+        "bbox_pct": [
+          95.476,
+          0.0,
+          100.0,
+          72.936
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246545.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246545.jpg",
+    "width": 2621,
+    "height": 3931,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9504,
+        "bbox_xyxy_px": [
+          221.9,
+          799.5,
+          1811.0,
+          3064.7
+        ],
+        "bbox_pct": [
+          8.465,
+          20.339,
+          69.096,
+          77.963
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246548.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246548.jpg",
+    "width": 2700,
+    "height": 3877,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9844,
+        "bbox_xyxy_px": [
+          315.3,
+          569.3,
+          2136.2,
+          3170.3
+        ],
+        "bbox_pct": [
+          11.677,
+          14.684,
+          79.119,
+          81.771
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246549.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246549.jpg",
+    "width": 2692,
+    "height": 3930,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9606,
+        "bbox_xyxy_px": [
+          671.4,
+          804.0,
+          2406.9,
+          3172.0
+        ],
+        "bbox_pct": [
+          24.941,
+          20.458,
+          89.408,
+          80.713
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246550.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246550.jpg",
+    "width": 2678,
+    "height": 3930,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9004,
+        "bbox_xyxy_px": [
+          274.6,
+          805.9,
+          1800.9,
+          3130.6
+        ],
+        "bbox_pct": [
+          10.254,
+          20.507,
+          67.25,
+          79.659
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246553.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246553.jpg",
+    "width": 2648,
+    "height": 3934,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9548,
+        "bbox_xyxy_px": [
+          249.4,
+          458.0,
+          2020.4,
+          3226.6
+        ],
+        "bbox_pct": [
+          9.419,
+          11.642,
+          76.299,
+          82.019
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246554.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246554.jpg",
+    "width": 2670,
+    "height": 3943,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9597,
+        "bbox_xyxy_px": [
+          666.8,
+          675.5,
+          2408.9,
+          3211.3
+        ],
+        "bbox_pct": [
+          24.973,
+          17.131,
+          90.222,
+          81.443
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246555.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246555.jpg",
+    "width": 2722,
+    "height": 3952,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9705,
+        "bbox_xyxy_px": [
+          202.5,
+          536.5,
+          2184.8,
+          3271.5
+        ],
+        "bbox_pct": [
+          7.439,
+          13.574,
+          80.263,
+          82.78
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246557.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246557.jpg",
+    "width": 2665,
+    "height": 3904,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9517,
+        "bbox_xyxy_px": [
+          303.1,
+          692.7,
+          1979.4,
+          3164.7
+        ],
+        "bbox_pct": [
+          11.373,
+          17.742,
+          74.272,
+          81.064
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246558.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246558.jpg",
+    "width": 2634,
+    "height": 3903,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.825,
+        "bbox_xyxy_px": [
+          362.6,
+          436.3,
+          2367.1,
+          2054.1
+        ],
+        "bbox_pct": [
+          13.766,
+          11.178,
+          89.868,
+          52.629
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.4563,
+        "bbox_xyxy_px": [
+          328.6,
+          459.4,
+          2377.1,
+          3058.4
+        ],
+        "bbox_pct": [
+          12.477,
+          11.771,
+          90.246,
+          78.36
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246560.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246560.jpg",
+    "width": 2661,
+    "height": 3934,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9658,
+        "bbox_xyxy_px": [
+          294.1,
+          738.8,
+          1888.9,
+          3106.5
+        ],
+        "bbox_pct": [
+          11.051,
+          18.781,
+          70.983,
+          78.964
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246561.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246561.jpg",
+    "width": 2665,
+    "height": 3908,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8823,
+        "bbox_xyxy_px": [
+          862.6,
+          831.1,
+          2400.3,
+          3072.1
+        ],
+        "bbox_pct": [
+          32.37,
+          21.266,
+          90.067,
+          78.61
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP246563.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP246563.jpg",
+    "width": 2660,
+    "height": 3917,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9446,
+        "bbox_xyxy_px": [
+          280.9,
+          748.3,
+          1914.1,
+          3162.1
+        ],
+        "bbox_pct": [
+          10.56,
+          19.104,
+          71.957,
+          80.726
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247704.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247704.jpg",
+    "width": 2665,
+    "height": 3926,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9303,
+        "bbox_xyxy_px": [
+          286.3,
+          538.0,
+          2016.7,
+          3349.2
+        ],
+        "bbox_pct": [
+          10.744,
+          13.705,
+          75.672,
+          85.309
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247706.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247706.jpg",
+    "width": 2625,
+    "height": 3925,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9556,
+        "bbox_xyxy_px": [
+          225.6,
+          731.1,
+          1758.8,
+          3131.3
+        ],
+        "bbox_pct": [
+          8.593,
+          18.627,
+          67.0,
+          79.779
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247707.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247707.jpg",
+    "width": 2639,
+    "height": 3926,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9404,
+        "bbox_xyxy_px": [
+          235.5,
+          854.4,
+          1778.4,
+          3103.6
+        ],
+        "bbox_pct": [
+          8.922,
+          21.763,
+          67.389,
+          79.053
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247708.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247708.jpg",
+    "width": 2660,
+    "height": 3935,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9502,
+        "bbox_xyxy_px": [
+          858.0,
+          799.6,
+          2425.1,
+          3105.5
+        ],
+        "bbox_pct": [
+          32.255,
+          20.32,
+          91.169,
+          78.921
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247709.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247709.jpg",
+    "width": 2657,
+    "height": 3939,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9359,
+        "bbox_xyxy_px": [
+          221.5,
+          923.7,
+          1766.0,
+          3103.5
+        ],
+        "bbox_pct": [
+          8.336,
+          23.45,
+          66.466,
+          78.79
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247710.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247710.jpg",
+    "width": 2692,
+    "height": 3890,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9231,
+        "bbox_xyxy_px": [
+          314.0,
+          424.9,
+          2384.3,
+          3212.6
+        ],
+        "bbox_pct": [
+          11.665,
+          10.924,
+          88.568,
+          82.586
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247711.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247711.jpg",
+    "width": 1356,
+    "height": 1950,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8202,
+        "bbox_xyxy_px": [
+          156.5,
+          403.0,
+          882.3,
+          1694.5
+        ],
+        "bbox_pct": [
+          11.539,
+          20.669,
+          65.065,
+          86.897
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.705,
+        "bbox_xyxy_px": [
+          157.3,
+          1207.1,
+          877.2,
+          1507.5
+        ],
+        "bbox_pct": [
+          11.601,
+          61.901,
+          64.694,
+          77.31
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247712.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247712.jpg",
+    "width": 2634,
+    "height": 3948,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8709,
+        "bbox_xyxy_px": [
+          927.5,
+          804.4,
+          2376.7,
+          3073.9
+        ],
+        "bbox_pct": [
+          35.214,
+          20.376,
+          90.232,
+          77.859
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.7755,
+        "bbox_xyxy_px": [
+          934.4,
+          2.7,
+          2376.4,
+          2663.2
+        ],
+        "bbox_pct": [
+          35.475,
+          0.069,
+          90.219,
+          67.456
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.6942,
+        "bbox_xyxy_px": [
+          953.0,
+          568.9,
+          2371.3,
+          2079.1
+        ],
+        "bbox_pct": [
+          36.182,
+          14.409,
+          90.026,
+          52.663
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.3375,
+        "bbox_xyxy_px": [
+          947.7,
+          812.0,
+          2371.4,
+          1439.8
+        ],
+        "bbox_pct": [
+          35.979,
+          20.567,
+          90.03,
+          36.468
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247715.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247715.jpg",
+    "width": 2626,
+    "height": 3948,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9392,
+        "bbox_xyxy_px": [
+          251.4,
+          716.2,
+          1905.1,
+          3159.3
+        ],
+        "bbox_pct": [
+          9.575,
+          18.14,
+          72.546,
+          80.022
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247721.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247721.jpg",
+    "width": 2657,
+    "height": 3921,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9093,
+        "bbox_xyxy_px": [
+          770.8,
+          783.8,
+          2383.3,
+          3135.3
+        ],
+        "bbox_pct": [
+          29.009,
+          19.99,
+          89.698,
+          79.963
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247723.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247723.jpg",
+    "width": 2643,
+    "height": 3922,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9595,
+        "bbox_xyxy_px": [
+          432.5,
+          502.7,
+          2417.2,
+          3361.3
+        ],
+        "bbox_pct": [
+          16.362,
+          12.818,
+          91.457,
+          85.704
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247724.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247724.jpg",
+    "width": 2630,
+    "height": 3917,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9637,
+        "bbox_xyxy_px": [
+          245.9,
+          795.2,
+          1860.9,
+          3138.0
+        ],
+        "bbox_pct": [
+          9.349,
+          20.302,
+          70.758,
+          80.113
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247725.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247725.jpg",
+    "width": 2661,
+    "height": 3939,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9586,
+        "bbox_xyxy_px": [
+          803.1,
+          824.1,
+          2412.9,
+          3086.5
+        ],
+        "bbox_pct": [
+          30.181,
+          20.921,
+          90.677,
+          78.358
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247726.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247726.jpg",
+    "width": 2616,
+    "height": 3913,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9479,
+        "bbox_xyxy_px": [
+          769.1,
+          795.1,
+          2436.2,
+          3176.7
+        ],
+        "bbox_pct": [
+          29.4,
+          20.319,
+          93.126,
+          81.184
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.4262,
+        "bbox_xyxy_px": [
+          2545.3,
+          16.5,
+          2616.0,
+          2502.2
+        ],
+        "bbox_pct": [
+          97.298,
+          0.422,
+          100.0,
+          63.946
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247728.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247728.jpg",
+    "width": 2620,
+    "height": 3912,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.944,
+        "bbox_xyxy_px": [
+          878.6,
+          806.1,
+          2424.0,
+          3139.3
+        ],
+        "bbox_pct": [
+          33.536,
+          20.607,
+          92.52,
+          80.247
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247730.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247730.jpg",
+    "width": 2679,
+    "height": 3912,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8875,
+        "bbox_xyxy_px": [
+          974.9,
+          822.5,
+          2400.2,
+          3580.7
+        ],
+        "bbox_pct": [
+          36.392,
+          21.026,
+          89.594,
+          91.53
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.5974,
+        "bbox_xyxy_px": [
+          963.7,
+          26.3,
+          2410.9,
+          2691.1
+        ],
+        "bbox_pct": [
+          35.971,
+          0.673,
+          89.994,
+          68.79
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.263,
+        "bbox_xyxy_px": [
+          2579.5,
+          7.1,
+          2679.0,
+          2684.1
+        ],
+        "bbox_pct": [
+          96.287,
+          0.183,
+          100.0,
+          68.612
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.2571,
+        "bbox_xyxy_px": [
+          975.8,
+          2469.8,
+          2406.2,
+          3069.2
+        ],
+        "bbox_pct": [
+          36.422,
+          63.133,
+          89.817,
+          78.456
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247732.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247732.jpg",
+    "width": 2652,
+    "height": 3913,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9087,
+        "bbox_xyxy_px": [
+          300.8,
+          415.6,
+          2370.1,
+          3232.8
+        ],
+        "bbox_pct": [
+          11.343,
+          10.622,
+          89.372,
+          82.617
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247737.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247737.jpg",
+    "width": 2608,
+    "height": 3935,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8785,
+        "bbox_xyxy_px": [
+          754.0,
+          800.4,
+          2416.8,
+          3083.0
+        ],
+        "bbox_pct": [
+          28.912,
+          20.341,
+          92.669,
+          78.348
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247738.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247738.jpg",
+    "width": 2647,
+    "height": 3890,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.8889,
+        "bbox_xyxy_px": [
+          374.5,
+          798.8,
+          1957.2,
+          3062.6
+        ],
+        "bbox_pct": [
+          14.149,
+          20.534,
+          73.941,
+          78.73
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP247742.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP247742.jpg",
+    "width": 2670,
+    "height": 3916,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9514,
+        "bbox_xyxy_px": [
+          615.3,
+          795.0,
+          2387.3,
+          3144.7
+        ],
+        "bbox_pct": [
+          23.046,
+          20.302,
+          89.414,
+          80.303
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP248897.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP248897.jpg",
+    "width": 2612,
+    "height": 3939,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9671,
+        "bbox_xyxy_px": [
+          864.4,
+          799.9,
+          2407.8,
+          3106.7
+        ],
+        "bbox_pct": [
+          33.094,
+          20.307,
+          92.183,
+          78.871
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP251278.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP251278.jpg",
+    "width": 2692,
+    "height": 3916,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9425,
+        "bbox_xyxy_px": [
+          266.4,
+          769.0,
+          1783.5,
+          3136.9
+        ],
+        "bbox_pct": [
+          9.896,
+          19.638,
+          66.253,
+          80.106
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP251332.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP251332.jpg",
+    "width": 2685,
+    "height": 3946,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9097,
+        "bbox_xyxy_px": [
+          814.3,
+          815.0,
+          2414.0,
+          3110.0
+        ],
+        "bbox_pct": [
+          30.326,
+          20.654,
+          89.907,
+          78.815
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP256231.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP256231.jpg",
+    "width": 2624,
+    "height": 3875,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9722,
+        "bbox_xyxy_px": [
+          781.5,
+          786.9,
+          2362.6,
+          3039.6
+        ],
+        "bbox_pct": [
+          29.783,
+          20.308,
+          90.039,
+          78.442
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DP257372.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DP257372.jpg",
+    "width": 2533,
+    "height": 3837,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9618,
+        "bbox_xyxy_px": [
+          576.7,
+          549.3,
+          2331.8,
+          3183.3
+        ],
+        "bbox_pct": [
+          22.766,
+          14.317,
+          92.056,
+          82.965
+        ]
+      },
+      {
+        "label": "cadre",
+        "score": 0.3168,
+        "bbox_xyxy_px": [
+          0.0,
+          0.0,
+          130.0,
+          2792.5
+        ],
+        "bbox_pct": [
+          0.0,
+          0.0,
+          5.134,
+          72.778
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT1036.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT1036.jpg",
+    "width": 2536,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9753,
+        "bbox_xyxy_px": [
+          278.6,
+          753.0,
+          1931.6,
+          2996.5
+        ],
+        "bbox_pct": [
+          10.986,
+          20.232,
+          76.168,
+          80.508
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT200625.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT200625.jpg",
+    "width": 2454,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9186,
+        "bbox_xyxy_px": [
+          707.2,
+          706.9,
+          2318.8,
+          2962.0
+        ],
+        "bbox_pct": [
+          28.819,
+          18.994,
+          94.49,
+          79.582
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT200626.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT200626.jpg",
+    "width": 2537,
+    "height": 4000,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9332,
+        "bbox_xyxy_px": [
+          106.2,
+          802.4,
+          1714.2,
+          3185.8
+        ],
+        "bbox_pct": [
+          4.186,
+          20.061,
+          67.567,
+          79.645
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT200627.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT200627.jpg",
+    "width": 2467,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9671,
+        "bbox_xyxy_px": [
+          212.4,
+          503.7,
+          2007.7,
+          3138.4
+        ],
+        "bbox_pct": [
+          8.611,
+          13.532,
+          81.38,
+          84.32
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT200628.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT200628.jpg",
+    "width": 2658,
+    "height": 4000,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9492,
+        "bbox_xyxy_px": [
+          841.6,
+          750.5,
+          2448.1,
+          3194.5
+        ],
+        "bbox_pct": [
+          31.661,
+          18.761,
+          92.104,
+          79.862
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT224367.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT224367.jpg",
+    "width": 2559,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9549,
+        "bbox_xyxy_px": [
+          632.8,
+          739.3,
+          2276.1,
+          2987.4
+        ],
+        "bbox_pct": [
+          24.727,
+          19.863,
+          88.944,
+          80.263
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT2792.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT2792.jpg",
+    "width": 2460,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9367,
+        "bbox_xyxy_px": [
+          820.9,
+          671.6,
+          2335.1,
+          3000.0
+        ],
+        "bbox_pct": [
+          33.37,
+          18.044,
+          94.924,
+          80.601
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT2793.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT2793.jpg",
+    "width": 2456,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9205,
+        "bbox_xyxy_px": [
+          165.1,
+          733.9,
+          1694.5,
+          2964.5
+        ],
+        "bbox_pct": [
+          6.722,
+          19.717,
+          68.995,
+          79.648
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT458.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT458.jpg",
+    "width": 2588,
+    "height": 3717,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.6429,
+        "bbox_xyxy_px": [
+          2467.6,
+          0.0,
+          2588.0,
+          2650.6
+        ],
+        "bbox_pct": [
+          95.348,
+          0.0,
+          100.0,
+          71.309
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT4807.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT4807.jpg",
+    "width": 2453,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.926,
+        "bbox_xyxy_px": [
+          802.6,
+          814.7,
+          2261.3,
+          2917.1
+        ],
+        "bbox_pct": [
+          32.718,
+          21.89,
+          92.183,
+          78.373
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT4808.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT4808.jpg",
+    "width": 3811,
+    "height": 2527,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.7615,
+        "bbox_xyxy_px": [
+          775.6,
+          257.5,
+          3287.1,
+          2527.0
+        ],
+        "bbox_pct": [
+          20.352,
+          10.188,
+          86.253,
+          100.0
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT4810.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT4810.jpg",
+    "width": 2501,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9182,
+        "bbox_xyxy_px": [
+          750.2,
+          753.6,
+          2263.1,
+          2975.3
+        ],
+        "bbox_pct": [
+          29.998,
+          20.246,
+          90.49,
+          79.937
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT4811.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT4811.jpg",
+    "width": 2498,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.975,
+        "bbox_xyxy_px": [
+          582.2,
+          637.7,
+          2285.2,
+          3047.1
+        ],
+        "bbox_pct": [
+          23.306,
+          17.134,
+          91.481,
+          81.866
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT4812.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT4812.jpg",
+    "width": 1250,
+    "height": 1861,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9544,
+        "bbox_xyxy_px": [
+          403.2,
+          378.0,
+          1145.9,
+          1464.4
+        ],
+        "bbox_pct": [
+          32.252,
+          20.31,
+          91.672,
+          78.69
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT4813.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT4813.jpg",
+    "width": 2520,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9084,
+        "bbox_xyxy_px": [
+          780.6,
+          749.1,
+          2274.9,
+          2952.3
+        ],
+        "bbox_pct": [
+          30.976,
+          20.125,
+          90.273,
+          79.321
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT4814.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT4814.jpg",
+    "width": 1272,
+    "height": 1861,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.5054,
+        "bbox_xyxy_px": [
+          1198.9,
+          0.0,
+          1272.0,
+          1357.1
+        ],
+        "bbox_pct": [
+          94.254,
+          0.0,
+          100.0,
+          72.921
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT4837.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT4837.jpg",
+    "width": 2482,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9646,
+        "bbox_xyxy_px": [
+          784.2,
+          646.4,
+          2264.5,
+          3055.1
+        ],
+        "bbox_pct": [
+          31.594,
+          17.368,
+          91.238,
+          82.083
+        ]
+      }
+    ]
+  },
+  {
+    "image": "DT5167.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/DT5167.jpg",
+    "width": 2473,
+    "height": 3722,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.945,
+        "bbox_xyxy_px": [
+          471.2,
+          458.9,
+          2260.2,
+          3184.4
+        ],
+        "bbox_pct": [
+          19.055,
+          12.33,
+          91.394,
+          85.555
+        ]
+      }
+    ]
+  },
+  {
+    "image": "In07A_10_42305.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_10_42305.jpg",
+    "width": 5500,
+    "height": 7594,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9613,
+        "bbox_xyxy_px": [
+          888.4,
+          1179.1,
+          4209.8,
+          6262.6
+        ],
+        "bbox_pct": [
+          16.153,
+          15.526,
+          76.542,
+          82.467
+        ]
+      }
+    ]
+  },
+  {
+    "image": "In07A_10_42307.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_10_42307.jpg",
+    "width": 5500,
+    "height": 7594,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9413,
+        "bbox_xyxy_px": [
+          1370.3,
+          1316.0,
+          4651.2,
+          6242.6
+        ],
+        "bbox_pct": [
+          24.914,
+          17.33,
+          84.567,
+          82.204
+        ]
+      }
+    ]
+  },
+  {
+    "image": "In07A_17_42309.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_17_42309.jpg",
+    "width": 5500,
+    "height": 7594,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9381,
+        "bbox_xyxy_px": [
+          876.7,
+          1541.6,
+          4123.5,
+          6144.5
+        ],
+        "bbox_pct": [
+          15.94,
+          20.3,
+          74.973,
+          80.912
+        ]
+      }
+    ]
+  },
+  {
+    "image": "In07A_17_42310.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_17_42310.jpg",
+    "width": 5500,
+    "height": 7594,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9511,
+        "bbox_xyxy_px": [
+          1735.0,
+          1544.6,
+          4663.8,
+          6142.4
+        ],
+        "bbox_pct": [
+          31.546,
+          20.339,
+          84.797,
+          80.885
+        ]
+      }
+    ]
+  },
+  {
+    "image": "In07A_18_42311.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_18_42311.jpg",
+    "width": 5500,
+    "height": 7594,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9561,
+        "bbox_xyxy_px": [
+          1464.1,
+          1409.1,
+          4658.8,
+          6101.3
+        ],
+        "bbox_pct": [
+          26.62,
+          18.556,
+          84.706,
+          80.344
+        ]
+      }
+    ]
+  },
+  {
+    "image": "In07A_18_42312.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_18_42312.jpg",
+    "width": 5500,
+    "height": 7594,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9705,
+        "bbox_xyxy_px": [
+          851.9,
+          1556.0,
+          3886.9,
+          5948.1
+        ],
+        "bbox_pct": [
+          15.489,
+          20.489,
+          70.672,
+          78.326
+        ]
+      }
+    ]
+  },
+  {
+    "image": "In07A_19_36680.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_19_36680.jpg",
+    "width": 6023,
+    "height": 8305,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9002,
+        "bbox_xyxy_px": [
+          842.0,
+          922.3,
+          5284.3,
+          7094.3
+        ],
+        "bbox_pct": [
+          13.98,
+          11.105,
+          87.735,
+          85.421
+        ]
+      }
+    ]
+  },
+  {
+    "image": "In07A_19_36682.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_19_36682.jpg",
+    "width": 6023,
+    "height": 8305,
+    "detections": []
+  },
+  {
+    "image": "In07A_6_36659.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_6_36659.jpg",
+    "width": 6023,
+    "height": 8305,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9706,
+        "bbox_xyxy_px": [
+          1911.3,
+          1913.6,
+          5003.8,
+          6362.4
+        ],
+        "bbox_pct": [
+          31.733,
+          23.041,
+          83.078,
+          76.61
+        ]
+      }
+    ]
+  },
+  {
+    "image": "In07A_6_36662.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/In07A_6_36662.jpg",
+    "width": 6023,
+    "height": 8305,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9555,
+        "bbox_xyxy_px": [
+          1004.8,
+          1829.3,
+          4073.9,
+          6325.7
+        ],
+        "bbox_pct": [
+          16.682,
+          22.027,
+          67.639,
+          76.168
+        ]
+      }
+    ]
+  },
+  {
+    "image": "main-image-2.jpeg",
+    "path": "/home/thraffray/memoire/dataset_albums/main-image-2.jpeg",
+    "width": 822,
+    "height": 1200,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9291,
+        "bbox_xyxy_px": [
+          86.6,
+          256.7,
+          538.9,
+          941.9
+        ],
+        "bbox_pct": [
+          10.532,
+          21.391,
+          65.56,
+          78.488
+        ]
+      }
+    ]
+  },
+  {
+    "image": "main-image.jpeg",
+    "path": "/home/thraffray/memoire/dataset_albums/main-image.jpeg",
+    "width": 802,
+    "height": 1200,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9435,
+        "bbox_xyxy_px": [
+          81.2,
+          233.5,
+          562.2,
+          959.5
+        ],
+        "bbox_pct": [
+          10.124,
+          19.46,
+          70.099,
+          79.96
+        ]
+      }
+    ]
+  },
+  {
+    "image": "sf55-121-10-11b.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/sf55-121-10-11b.jpg",
+    "width": 840,
+    "height": 1238,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9605,
+        "bbox_xyxy_px": [
+          83.4,
+          289.5,
+          559.2,
+          963.2
+        ],
+        "bbox_pct": [
+          9.923,
+          23.381,
+          66.566,
+          77.804
+        ]
+      }
+    ]
+  },
+  {
+    "image": "sf55-121-10-19b.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/sf55-121-10-19b.jpg",
+    "width": 840,
+    "height": 1210,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9385,
+        "bbox_xyxy_px": [
+          251.2,
+          217.9,
+          747.1,
+          984.4
+        ],
+        "bbox_pct": [
+          29.905,
+          18.01,
+          88.944,
+          81.355
+        ]
+      }
+    ]
+  },
+  {
+    "image": "sf55-121-10-20b.jpg",
+    "path": "/home/thraffray/memoire/dataset_albums/sf55-121-10-20b.jpg",
+    "width": 840,
+    "height": 1247,
+    "detections": [
+      {
+        "label": "cadre",
+        "score": 0.9349,
+        "bbox_xyxy_px": [
+          284.3,
+          190.3,
+          779.1,
+          1027.9
+        ],
+        "bbox_pct": [
+          33.847,
+          15.259,
+          92.752,
+          82.427
+        ]
+      }
+    ]
+  }
+]
