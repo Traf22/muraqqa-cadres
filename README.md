@@ -1,9 +1,9 @@
 # Le muraqqa comme objet — détection et segmentation automatiques des cadres
 
 > Code, données d'annotation et modèles du mémoire de master *Humanités numériques et computationnelles* (École nationale des chartes – Université PSL, 2026) :
-> **« Le muraqqa comme objet : définition, fonctions et matérialité. Pour une approche codicologique et computationnelle des albums illustrés persans »**, par Thaïs Raffray.
+> **« Le muraqqa comme objet : définition, fonctions et matérialité. Pour une approche codicologique et computationnelle des albums illustrés »**, par Thaïs Raffray.
 
-Ce dépôt accompagne le chapitre 2 du mémoire (*Constitution du corpus et pipeline d'annotation automatique des cadres*). Il rassemble la chaîne de traitement complète qui va de l'annotation manuelle des pages d'albums illustrés (*muraqqa*) à l'entraînement d'un modèle de segmentation d'instances capable de localiser automatiquement le **cadre** — la bordure colorée et enluminée qui sertit chaque œuvre sur la page.
+Ce dépôt accompagne le chapitre 2 du mémoire. Il rassemble la chaîne de traitement complète qui va de l'annotation manuelle des pages d'albums illustrés (*muraqqa*) à l'entraînement d'un modèle de segmentation d'instances capable de localiser automatiquement le **cadre** — la bordure colorée et enluminée qui sertit chaque œuvre sur la page.
 
 ## Sommaire
 
@@ -21,9 +21,9 @@ Ce dépôt accompagne le chapitre 2 du mémoire (*Constitution du corpus et pipe
 
 ## Contexte
 
-Un *muraqqa*, ou album illustré, est un objet composite qui rassemble calligraphies, peintures et dessins issus des collections princières du monde islamique. La recherche en histoire de l'art a longtemps réduit l'album à une simple boîte à images, éclipsé par les œuvres qu'il contient. Ce travail prend le parti inverse : analyser l'album **comme une œuvre à part entière**, dont l'unité visuelle se loge dans les éléments de mise en page et de décor.
+Un *muraqqa* est un objet composite qui rassemble calligraphies, peintures et dessins issus des collections princières du monde islamique. La recherche en histoire de l'art a longtemps réduit l'album à une simple boîte à images, éclipsé par les œuvres qu'il contient. Ce travail prend le parti inverse : analyser l'album **comme une œuvre à part entière**, dont l'unité visuelle se loge dans les éléments de mise en page et de décor.
 
-Parmi ces éléments, le **cadre** présente une propriété remarquable : à la différence des motifs décoratifs des marges, qui circulent librement d'une tradition picturale à l'autre, les cadres d'un même album obéissent à une logique systématique (largeurs de bandes, couleurs, présence de filets dorés). Cette régularité en fait un **marqueur d'appartenance** candidat, que des méthodes computationnelles peuvent espérer détecter et quantifier afin de rattacher un feuillet isolé à l'album dont il est issu.
+Parmi ces éléments, le **cadre** présente une propriété remarquable : à la différence des motifs décoratifs des marges, qui circulent librement d'une tradition picturale à l'autre, les cadres d'un même album obéissent à une logique plus systématique (largeurs de bandes, couleurs, présence de filets dorés). Cette régularité en fait un **marqueur d'appartenance** candidat, que des méthodes computationnelles peuvent espérer détecter et quantifier afin de rattacher un feuillet isolé à l'album dont il est issu.
 
 ## Corpus et données
 
@@ -168,7 +168,7 @@ Les poids entraînés (`best.pt`) sont fournis dans `resultats_seg/` et `resulta
 
 ## Crédits et licence
 
-**Auteur :** Thaïs Raffray — mémoire de master *Humanités numériques et computationnelles*, École nationale des chartes (Université PSL), 2026.
+**Auteur :** Thaïs Raffray — mémoire de master *Humanités numériques*, École nationale des chartes (Université PSL), 2026.
 
 Le modèle EfficientNet-B7 de pré-entraînement provient du projet **[ThierryNum-ENC](https://github.com/DeniseAtzori/ThierryNum-ENC)** (Denise Atzori et Chiara Tedesco, hackathon ENC autour du fonds Thierry / INHA). La détection et la segmentation reposent sur **[Ultralytics YOLO11](https://github.com/ultralytics/ultralytics)**.
 
